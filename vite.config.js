@@ -2,9 +2,6 @@ import path from 'path';
 import checker from 'vite-plugin-checker';
 import { loadEnv, defineConfig } from 'vite';
 import react from '@vitejs/plugin-react-swc';
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
 
 // ----------------------------------------------------------------------
 
