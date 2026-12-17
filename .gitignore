@@ -13,6 +13,8 @@ out/
 *.local
 
 # Environment variables
+.env
+.env.*
 !.env.example
 
 # Keys / credentials
@@ -37,6 +39,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Editor directories and files
+.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
@@ -123,4 +126,3 @@ firebase-debug.log
 
 # Turbo
 .turbo
-config.bat
