@@ -124,5 +124,4 @@ firebase-debug.log
 # Turbo
 .turbo
 
-.env
-.env.local
+config.bat
